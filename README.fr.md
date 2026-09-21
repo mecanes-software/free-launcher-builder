@@ -104,4 +104,6 @@ Publié sous la [licence MIT](LICENSE).
 
 ---
 
+📖 Lire le tutoriel : [TUTORIAL.fr.md](TUTORIAL.fr.md) (projet de jeu attendu & structure JSON).
+
 🇬🇧 Read the documentation in English: [README.md](README.md)

@@ -104,4 +104,6 @@ Released under the [MIT License](LICENSE).
 
 ---
 
+📖 Read the tutorial: [TUTORIAL.md](TUTORIAL.md) (expected game project & JSON structure).
+
 🇫🇷 Read the documentation in French: [README.fr.md](README.fr.md)
