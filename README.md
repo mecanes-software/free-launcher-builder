@@ -1,5 +1,8 @@
 # Free Launcher Builder
 
+<img width="783" height="1015" alt="image" src="https://github.com/user-attachments/assets/7dd1e008-0bdb-41b6-bf5f-a2d373898e50" />
+
+
 A Windows WPF application that lets you **configure and generate a fully standalone game launcher** without writing a single line of code.
 
 Instead of manually editing JSON configuration files, you fill in a graphical interface. The builder then produces a **single portable EXE** that launches your game, configuration included.
